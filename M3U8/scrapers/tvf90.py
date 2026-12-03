@@ -1,4 +1,5 @@
 import base64
+import binascii
 import re
 from functools import partial
 from typing import Any
@@ -25,6 +26,20 @@ BASE_URL = "https://tvf90.com"
 
 def cleanup(s: str) -> str:
     return re.sub(r"(\r|\n|\t)", "", s).strip()
+
+
+def decode_b64_url(raw_b64: str) -> str | None:
+    val = raw_b64.strip()
+    if not val:
+        return None
+    if val.startswith(("http://", "https://")):
+        return val
+    try:
+        padded = val + "=" * (-len(val) % 4)
+        decoded = base64.urlsafe_b64decode(padded).decode("utf-8").strip()
+        return decoded if decoded.startswith(("http://", "https://")) else None
+    except (binascii.Error, UnicodeDecodeError, ValueError):
+        return None
 
 
 async def process_event(url: str, url_num: int) -> str | None:
@@ -82,7 +97,11 @@ async def get_events() -> list[Event]:
         api_data = {"timestamp": now.timestamp()}
 
         if r := await network.request(API_URL, log=log):
-            api_data: dict[str, list[dict[str, Any]]] = r.json()
+            try:
+                api_data: dict[str, Any] = r.json()
+            except Exception as e:
+                log.warning(f"Failed to parse API JSON: {e}")
+                api_data = {}
 
             api_data["timestamp"] = now.timestamp()
 
@@ -95,11 +114,11 @@ async def get_events() -> list[Event]:
         elif not (stream_embeds := stream_attrs.get("embeds", {}).get("data")):
             continue
 
-        event_name = stream_attrs["diary_description"]
+        event_name = stream_attrs.get("diary_description", "")
 
-        event_date = stream_attrs["date_diary"]
+        event_date = stream_attrs.get("date_diary", "")
 
-        if event_date != f"{now.date()}":
+        if not event_name or event_date != f"{now.date()}":
             continue
 
         try:
@@ -128,11 +147,17 @@ async def get_events() -> list[Event]:
             if not (b64_link := dict(parse_qsl(splits.query)).get("r")):
                 continue
 
+            if not (decoded_link := decode_b64_url(b64_link)):
+                log.warning(f"Skipping malformed base64 link for {name}")
+                continue
+
+            embed_name = frames_attrs.get("embed_name", "Server")
+
             events.append(
                 Event(
                     sport=sport,
-                    name=f"{name} | {frames_attrs["embed_name"]}",
-                    link=base64.b64decode(b64_link).decode("utf-8").strip(),
+                    name=f"{name} | {embed_name}",
+                    link=decoded_link,
                     timestamp=now.timestamp(),
                 )
             )
