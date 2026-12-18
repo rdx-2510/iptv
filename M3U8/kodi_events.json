@@ -10,25 +10,49 @@
       "teamBFlag": "",
       "eventName": "2. Bundesliga",
       "event_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "Fox Sports 2 [TVF90]",
-        "stream_url": "https://1.ftlly.com:443/foxsports2/mono.m3u8?token=fecac01d4e9d38ff8875c3b487bc7922a656f2a8-85-1797594396-1797576396",
+        "stream_url": "https://9.ftlly.com:443/foxsports2/mono.m3u8?token=ed53c44527e1083731d7f41d0f5379fbc39dfec5-b9-1797601624-1797583624",
         "referer": "https://tvf90.com/3.php?stream=foxsports2",
         "origin": "https://tvf90.com/3.php?stream=foxsports2",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "Fox Sports 2 | OP2 [TVF90] 2",
-        "stream_url": "https://3.ftlly.com:443/foxsports2/mono.m3u8?token=99ac776c59c300df45dd0369cf2b1d157d98e608-34-1797594397-1797576397",
+        "stream_url": "https://14.ftlly.com:443/foxsports2/mono.m3u8?token=94b2237f05f31f3742fd43b63110dfe95a31e0df-5a-1797601624-1797583624",
         "referer": "https://tvf90.com/2.php?stream=foxsports2",
         "origin": "https://tvf90.com/2.php?stream=foxsports2",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
+  },
+  {
+    "status": "LIVE",
+    "Category": "Football",
+    "event_name": "Sydney FC Vs Perth Glory",
+    "eventInfo": {
+      "teamA": "Sydney FC",
+      "teamB": "Perth Glory",
+      "teamAFlag": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/1308.png",
+      "teamBFlag": "",
+      "eventName": "Australia A-League",
+      "event_logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/1308.png",
+      "startTime": "18/12/2026 04:04:06 PM"
+    },
+    "streams": [
+      {
+        "channel_name": "FAWA",
+        "stream_url": "http://193.47.62.44/hls/GCCCA.m3u8",
+        "referer": "http://www.fawanews.sc/",
+        "origin": "http://www.fawanews.sc/",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+      }
+    ],
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -41,46 +65,46 @@
       "teamBFlag": "",
       "eventName": "Bundesliga",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "Disney + [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=171c1cf6399d0dccfb96ac4baf289ec863cee941-c3-1797622296-1797568296",
+        "stream_url": "https://khala.futvivosk.com/global/disney3/index.m3u8?token=31a44023a43e42cceb5498f9f4a55f8ff8b04f10-29-1797629523-1797575523",
         "referer": "https://streamxhd1.com/live1.php?stream=disney3",
         "origin": "https://streamxhd1.com/live1.php?stream=disney3",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "ESPN 2 [STRMXHD] 2",
-        "stream_url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=b096176bb21ad154de51c7485f93b19fdab87898-28-1797622296-1797568296",
+        "stream_url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=07377b4840763c5ecd87632746f0add68e8c68c3-56-1797629523-1797575523",
         "referer": "https://streamxhd1.com/live1.php?stream=espn2",
         "origin": "https://streamxhd1.com/live1.php?stream=espn2",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "ESPN 2 AR [STRMXHD] 3",
-        "stream_url": "https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=77883a671aba6f4e48c3d7038ea9a8e794016187-5a-1797622296-1797568296",
+        "stream_url": "https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=4561d6ae521202cb38f7f3470ee7ee128ef0c73c-52-1797629524-1797575524",
         "referer": "https://streamxhd1.com/live1.php?stream=espn2ar",
         "origin": "https://streamxhd1.com/live1.php?stream=espn2ar",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "Sportv BR [STRMXHD] 4",
-        "stream_url": "https://khala.futvivosk.com/global/sporttvbr1/index.m3u8?token=a0f6ccde6e20979da7e925d19237cd2628e939dc-92-1797622296-1797568296",
+        "stream_url": "https://khala.futvivosk.com/global/sporttvbr1/index.m3u8?token=61fc3320ea228b066a446bd70a6ce23d2373e1dc-0a-1797629524-1797575524",
         "referer": "https://streamxhd1.com/live1.php?stream=sporttvbr1",
         "origin": "https://streamxhd1.com/live1.php?stream=sporttvbr1",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "Universo [STRMXHD] 5",
-        "stream_url": "https://khala.futvivosk.com/global/universo/index.m3u8?token=cae87e0111df3649e0f57de85b368a4d374ea690-53-1797622297-1797568297",
+        "stream_url": "https://khala.futvivosk.com/global/universo/index.m3u8?token=e945d2a3b1a727ce48c4f7d46b958684bf9fcb54-bf-1797629524-1797575524",
         "referer": "https://streamxhd1.com/live1.php?stream=universo",
         "origin": "https://streamxhd1.com/live1.php?stream=universo",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -93,32 +117,32 @@
       "teamBFlag": "",
       "eventName": "Bundesliga",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "ESPN [TVF90]",
-        "stream_url": "https://13.ftlly.com:443/espn/mono.m3u8?token=422b4e428e2a7086f2a1c2cd6528e09f2f7a9dca-3c-1797594400-1797576400",
+        "stream_url": "https://4.ftlly.com:443/espn/mono.m3u8?token=779833f4d2bfe1700d4e0065fde0ac1e419b2c0b-3c-1797601628-1797583628",
         "referer": "https://tvf90.com/canal.php?stream=espn",
         "origin": "https://tvf90.com/canal.php?stream=espn",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "ESPN AR┃OP2 [TVF90] 2",
-        "stream_url": "https://10.ftlly.com:443/espn/mono.m3u8?token=f81273bc014182a208dfccb3642fc96a61e0640e-93-1797594400-1797576400",
+        "stream_url": "https://1.ftlly.com:443/espn/mono.m3u8?token=dba8ad512795baec1645c1c318ae7780113ce2e7-49-1797601628-1797583628",
         "referer": "https://tvf90.com/2.php?stream=espn",
         "origin": "https://tvf90.com/2.php?stream=espn",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "ESPN AR┃OP3 [TVF90] 3",
-        "stream_url": "https://12.ftlly.com:443/espn/mono.m3u8?token=b5ca0f896900737ac486a5480616cbe780ee8060-86-1797594400-1797576400",
+        "stream_url": "https://9.ftlly.com:443/espn/mono.m3u8?token=03ad78e58732892705f9b3ad9ba64c4dc60411b1-42-1797601628-1797583628",
         "referer": "https://tvf90.com/3.php?stream=espn",
         "origin": "https://tvf90.com/3.php?stream=espn",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -131,53 +155,53 @@
       "teamBFlag": "",
       "eventName": "Championship",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "ESPN 5 [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/espn5/index.m3u8?token=04500ad38955638402c659fd2ac34a86ba2bd267-01-1797622297-1797568297",
+        "stream_url": "https://khala.futvivosk.com/global/espn5/index.m3u8?token=5908411c150435ab73f415f551bf06d05f79274a-73-1797629524-1797575524",
         "referer": "https://streamxhd1.com/live1.php?stream=espn5",
         "origin": "https://streamxhd1.com/live1.php?stream=espn5",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "ESPN 5 [TVF90] 2",
-        "stream_url": "https://10.ftlly.com:443/espn5/mono.m3u8?token=008c477e953dc51217db140720de9cf44ccf874e-b2-1797594395-1797576395",
+        "stream_url": "https://5.ftlly.com:443/espn5/mono.m3u8?token=2220137aed922cf7568b1805562a4cf4a2638ad6-e9-1797601623-1797583623",
         "referer": "https://tvf90.com/1.php?stream=espn5",
         "origin": "https://tvf90.com/1.php?stream=espn5",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "ESPN 5 | HD [TVF90] 3",
-        "stream_url": "https://12.ftlly.com:443/espn5/mono.m3u8?token=64857c6a8718bcd1bdb9678141bd4b56c8765fbd-98-1797594396-1797576396",
+        "stream_url": "https://8.ftlly.com:443/espn5/mono.m3u8?token=62f72f9241c09487735930d5805db5ff7447fee0-14-1797601624-1797583624",
         "referer": "https://tvf90.com/hd.php?stream=espn5",
         "origin": "https://tvf90.com/hd.php?stream=espn5",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "ESPN 5 | OP2 [TVF90] 4",
-        "stream_url": "https://14.ftlly.com:443/espn5/mono.m3u8?token=54973152066d802a43288fa989efbc83a946a0db-64-1797594395-1797576395",
+        "stream_url": "https://13.ftlly.com:443/espn5/mono.m3u8?token=32904333d797828816b16cc63e60aed33525bf1f-d2-1797601623-1797583623",
         "referer": "https://tvf90.com/2.php?stream=espn5",
         "origin": "https://tvf90.com/2.php?stream=espn5",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "ESPN 5 | OP3 [TVF90] 5",
-        "stream_url": "https://13.ftlly.com:443/espn5/mono.m3u8?token=f186187b08b95ca9e4f13fd56ffb2da37c76169a-f5-1797594396-1797576396",
+        "stream_url": "https://10.ftlly.com:443/espn5/mono.m3u8?token=b7289e9db6112d5ff6ed672ebea3c3091e26e25c-79-1797601624-1797583624",
         "referer": "https://tvf90.com/3.php?stream=espn5",
         "origin": "https://tvf90.com/3.php?stream=espn5",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "FOX Sports 1 AR [STRMXHD] 6",
-        "stream_url": "https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=bb28cebe412be23cef26a8e06face9b793790e85-b1-1797622297-1797568297",
+        "stream_url": "https://khala.futvivosk.com/global/fox1ar/index.m3u8?token=003317e5248dbff8121dde677fc00be8065fcecd-c8-1797629524-1797575524",
         "referer": "https://streamxhd1.com/live1.php?stream=fox1ar",
         "origin": "https://streamxhd1.com/live1.php?stream=fox1ar",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -190,39 +214,63 @@
       "teamBFlag": "",
       "eventName": "Copa de Francia",
       "event_logo": "https://files.catbox.moe/jd3pxq.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "Win Sports [TVF90]",
-        "stream_url": "https://11.ftlly.com:443/winsports/mono.m3u8?token=f55482280331c4722ff9cf212cb6d2a145320a4f-36-1797594397-1797576397",
+        "stream_url": "https://12.ftlly.com:443/winsports/mono.m3u8?token=913e25b1937a0259647f262de4eb3cd0f671ae9b-b1-1797601625-1797583625",
         "referer": "https://tvf90.com/3.php?stream=winsports",
         "origin": "https://tvf90.com/3.php?stream=winsports",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "Win Sports | HD [TVF90] 2",
-        "stream_url": "https://13.ftlly.com:443/winsports/mono.m3u8?token=c611e6dfb51e4485ee7665b22d4681e6d7cfb17c-6b-1797594398-1797576398",
+        "stream_url": "https://3.ftlly.com:443/winsports/mono.m3u8?token=d0e6c26aeac4f06b2a3f9d850e783599e7dcc3c6-86-1797601626-1797583626",
         "referer": "https://tvf90.com/hd.php?stream=winsports",
         "origin": "https://tvf90.com/hd.php?stream=winsports",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "Win Sports | OP2 [TVF90] 3",
-        "stream_url": "https://1.ftlly.com:443/winsports/mono.m3u8?token=f55482280331c4722ff9cf212cb6d2a145320a4f-36-1797594397-1797576397",
+        "stream_url": "https://14.ftlly.com:443/winsports/mono.m3u8?token=f2466754a433a45437429ea0d8e040bf5e3c486e-de-1797601625-1797583625",
         "referer": "https://tvf90.com/1.php?stream=winsports",
         "origin": "https://tvf90.com/1.php?stream=winsports",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "Win Sports ┃OP3 [TVF90] 4",
-        "stream_url": "https://3.ftlly.com:443/winsports/mono.m3u8?token=bf8454ad3622025f231d6cd10276cda09e0332d0-18-1797594398-1797576398",
+        "stream_url": "https://8.ftlly.com:443/winsports/mono.m3u8?token=26b6c795b1f5b24277c5d62aa5e6e8276676b38b-f6-1797601625-1797583625",
         "referer": "https://tvf90.com/2.php?stream=winsports",
         "origin": "https://tvf90.com/2.php?stream=winsports",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
+  },
+  {
+    "status": "LIVE",
+    "Category": "Live Events",
+    "event_name": "Melbourne Renegades W Vs Sydney Sixers W",
+    "eventInfo": {
+      "teamA": "Melbourne Renegades W",
+      "teamB": "Sydney Sixers W",
+      "teamAFlag": "https://files.catbox.moe/jd3pxq.png",
+      "teamBFlag": "",
+      "eventName": "Cricket BBL",
+      "event_logo": "https://files.catbox.moe/jd3pxq.png",
+      "startTime": "18/12/2026 04:04:06 PM"
+    },
+    "streams": [
+      {
+        "channel_name": "FAWA",
+        "stream_url": "http://193.47.62.44/hls/GCCC.m3u8",
+        "referer": "http://www.fawanews.sc/",
+        "origin": "http://www.fawanews.sc/",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+      }
+    ],
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -235,7 +283,7 @@
       "teamBFlag": "",
       "eventName": "Cricket",
       "event_logo": "https://files.catbox.moe/rwd8mv.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
@@ -246,7 +294,7 @@
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -259,7 +307,7 @@
       "teamBFlag": "",
       "eventName": "Cricket",
       "event_logo": "https://files.catbox.moe/rwd8mv.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
@@ -270,7 +318,7 @@
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -283,18 +331,18 @@
       "teamBFlag": "",
       "eventName": "Eerste Divisie",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/105.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "ESPN 3 NL [TVF90]",
-        "stream_url": "https://9.ftlly.com:443/espn3_nl/mono.m3u8?token=3b0ae796d4aa0cbc3b4d3e9315736a719ad0f5f3-92-1797594398-1797576398",
+        "stream_url": "https://5.ftlly.com:443/espn3_nl/mono.m3u8?token=8afc47a064e1db5e60f98a63f795daadad467547-94-1797601626-1797583626",
         "referer": "https://tvf90.com/1.php?stream=espn3_nl",
         "origin": "https://tvf90.com/1.php?stream=espn3_nl",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -307,18 +355,18 @@
       "teamBFlag": "",
       "eventName": "Eredivisie",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "ESPN 2 NL [TVF90]",
-        "stream_url": "https://8.ftlly.com:443/espn2_nl/mono.m3u8?token=2357a975fc230182c28c8fc801e479242fccce7a-8c-1797594401-1797576401",
+        "stream_url": "https://14.ftlly.com:443/espn2_nl/mono.m3u8?token=f0e0b364dd9834ab2f765dfa8a1efda1a45880f9-6e-1797601629-1797583629",
         "referer": "https://tvf90.com/canal.php?stream=espn2_nl",
         "origin": "https://tvf90.com/canal.php?stream=espn2_nl",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -331,32 +379,32 @@
       "teamBFlag": "",
       "eventName": "Liga MX Femenil",
       "event_logo": "https://cdn.footystats.org/img/competitions/mexico-liga-mx-femenil.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "Canal 5 MX [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/canal5mx/index.m3u8?token=23005df8077b01139aec5bc0b388392381489b23-6e-1797622297-1797568297",
+        "stream_url": "https://khala.futvivosk.com/global/canal5mx/index.m3u8?token=3843678e9095ce5838bca44de4c718fb2418d011-94-1797629524-1797575524",
         "referer": "https://streamxhd1.com/live1.php?stream=canal5mx",
         "origin": "https://streamxhd1.com/live1.php?stream=canal5mx",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "TUDN MX [STRMXHD] 2",
-        "stream_url": "https://khala.futvivosk.com/global/tudnmx/index.m3u8?token=5f641cbb73ba7cf226fd9df7d9fa5f265f1b8996-66-1797622297-1797568297",
+        "stream_url": "https://khala.futvivosk.com/global/tudnmx/index.m3u8?token=c305ca6c1c625bab962a6a829cf821cf8c689390-8e-1797629525-1797575525",
         "referer": "https://streamxhd1.com/live1.php?stream=tudnmx",
         "origin": "https://streamxhd1.com/live1.php?stream=tudnmx",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "TUDN USA [STRMXHD] 3",
-        "stream_url": "https://khala.futvivosk.com/global/tudn_usa/index.m3u8?token=419aad07897c17aa6a83eb1c7b60b836e3cbad30-af-1797622297-1797568297",
+        "stream_url": "https://khala.futvivosk.com/global/tudn_usa/index.m3u8?token=42f86bb01fdaabcf109baee7121360992a52045f-9e-1797629525-1797575525",
         "referer": "https://streamxhd1.com/live1.php?stream=tudn_usa",
         "origin": "https://streamxhd1.com/live1.php?stream=tudn_usa",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -369,25 +417,25 @@
       "teamBFlag": "",
       "eventName": "MLS",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/19.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "Apple TV 1 [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/appletv1/index.m3u8?token=42264f15e42e3501b2df013a2c6f9565cb6a9295-5b-1797622298-1797568298",
+        "stream_url": "https://khala.futvivosk.com/global/appletv1/index.m3u8?token=ff69058d65acf4a7e22147ce670270e810437f4c-18-1797629525-1797575525",
         "referer": "https://streamxhd1.com/live1.php?stream=appletv1",
         "origin": "https://streamxhd1.com/live1.php?stream=appletv1",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "FOX Deportes USA [STRMXHD] 2",
-        "stream_url": "https://khala.futvivosk.com/global/fox_deportes_usa/index.m3u8?token=0a2e314d5ac013910b9b46e24f8218c86dc5106d-d4-1797622298-1797568298",
+        "stream_url": "https://khala.futvivosk.com/global/fox_deportes_usa/index.m3u8?token=a7bccaf252d6ba916c612003eead612c809166b9-3f-1797629525-1797575525",
         "referer": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
         "origin": "https://streamxhd1.com/live1.php?stream=fox_deportes_usa",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -400,118 +448,25 @@
       "teamBFlag": "",
       "eventName": "MMA LFA 248",
       "event_logo": "https://files.catbox.moe/jd3pxq.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "ESPN 2 [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=435b4416388117997dcf07154d2134ff2e1bd435-73-1797622301-1797568301",
+        "stream_url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=416af7bbc97b1e0c9c00d1db0787835e9d18a8e0-24-1797629528-1797575528",
         "referer": "https://streamxhd1.com/live1.php?stream=espn2",
         "origin": "https://streamxhd1.com/live1.php?stream=espn2",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "ESPN Deportes [STRMXHD] 2",
-        "stream_url": "https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=2ca3198357a255d78219ef502e7fa0767ead3b48-11-1797622301-1797568301",
+        "stream_url": "https://khala.futvivosk.com/global/espndeportes/index.m3u8?token=697040170c56a347628db0715179a2d394d20ccb-48-1797629528-1797575528",
         "referer": "https://streamxhd1.com/live1.php?stream=espndeportes",
         "origin": "https://streamxhd1.com/live1.php?stream=espndeportes",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
-  },
-  {
-    "status": "LIVE",
-    "Category": "Basketball",
-    "event_name": "Denver Nuggets Vs Atlanta Hawks",
-    "eventInfo": {
-      "teamA": "Denver Nuggets",
-      "teamB": "Atlanta Hawks",
-      "teamAFlag": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "teamBFlag": "",
-      "eventName": "NBA Basketball",
-      "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "startTime": "18/12/2026 02:03:39 PM"
-    },
-    "streams": [
-      {
-        "channel_name": "FAWA",
-        "stream_url": "http://193.47.62.59/hls/LFFFAA.m3u8",
-        "referer": "http://www.fawanews.sc/",
-        "origin": "http://www.fawanews.sc/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-      },
-      {
-        "channel_name": "FAWA 2",
-        "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3eb39dc9-8369-46d7-b551-b67557024ea5/master.m3u8",
-        "referer": "http://www.fawanews.sc/",
-        "origin": "http://www.fawanews.sc/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-      }
-    ],
-    "timestamp": 1797577419
-  },
-  {
-    "status": "LIVE",
-    "Category": "Basketball",
-    "event_name": "Indiana Pacers Vs Portland Trail Blazers",
-    "eventInfo": {
-      "teamA": "Indiana Pacers",
-      "teamB": "Portland Trail Blazers",
-      "teamAFlag": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "teamBFlag": "",
-      "eventName": "NBA Basketball",
-      "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "startTime": "18/12/2026 02:03:39 PM"
-    },
-    "streams": [
-      {
-        "channel_name": "FAWA",
-        "stream_url": "http://193.47.62.44/hls/LFFF.m3u8",
-        "referer": "http://www.fawanews.sc/",
-        "origin": "http://www.fawanews.sc/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-      },
-      {
-        "channel_name": "FAWA 2",
-        "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/00924fd5-17f1-408d-a39a-823bb9c1b107/master.m3u8",
-        "referer": "http://www.fawanews.sc/",
-        "origin": "http://www.fawanews.sc/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-      }
-    ],
-    "timestamp": 1797577419
-  },
-  {
-    "status": "LIVE",
-    "Category": "Basketball",
-    "event_name": "Philadelphia 76ers Vs Dallas Mavericks",
-    "eventInfo": {
-      "teamA": "Philadelphia 76ers",
-      "teamB": "Dallas Mavericks",
-      "teamAFlag": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "teamBFlag": "",
-      "eventName": "NBA Basketball",
-      "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "startTime": "18/12/2026 02:03:39 PM"
-    },
-    "streams": [
-      {
-        "channel_name": "FAWA",
-        "stream_url": "http://193.47.62.59/hls/LFFFA.m3u8",
-        "referer": "http://www.fawanews.sc/",
-        "origin": "http://www.fawanews.sc/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-      },
-      {
-        "channel_name": "FAWA 2",
-        "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/24c383b6-ac85-4081-887f-7a4822c2d490/master.m3u8",
-        "referer": "http://www.fawanews.sc/",
-        "origin": "http://www.fawanews.sc/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-      }
-    ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -524,18 +479,18 @@
       "teamBFlag": "",
       "eventName": "NBA",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "NBA League Pass 3 [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=dcd7a4529d9f48e6b090bc5000f2f24582c863ae-52-1797622298-1797568298",
+        "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=ed1c5cf2826d67b0491afe9a488b416f785cfc8c-5b-1797629525-1797575525",
         "referer": "https://streamxhd1.com/live1.php?stream=nba3",
         "origin": "https://streamxhd1.com/live1.php?stream=nba3",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -548,18 +503,18 @@
       "teamBFlag": "",
       "eventName": "NBA",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "NBA League Pass 7 [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=6adf4ccd2fad22568a49b69fb9bb6c96c266ae5b-a1-1797622300-1797568300",
+        "stream_url": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=191cce0c778d9f5b5a3b4488c834d760a01f1be8-1e-1797629527-1797575527",
         "referer": "https://streamxhd1.com/live1.php?stream=nba7",
         "origin": "https://streamxhd1.com/live1.php?stream=nba7",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -572,18 +527,18 @@
       "teamBFlag": "",
       "eventName": "NBA",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "NBA League Pass 4 [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=8d7e7139b397e81aeba42d32e3b16916f1183f34-36-1797622299-1797568299",
+        "stream_url": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=e1329b0b2e7cad9bc755f91c9f758abdb9fc766d-c9-1797629527-1797575527",
         "referer": "https://streamxhd1.com/live1.php?stream=nba4",
         "origin": "https://streamxhd1.com/live1.php?stream=nba4",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -596,18 +551,18 @@
       "teamBFlag": "",
       "eventName": "NBA",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "NBA League Pass 1 [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=e598bd11563e25eec253ced904076709ce999867-97-1797622298-1797568298",
+        "stream_url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=45f3e8213197d185213a8cf6b02ea685c4679fce-ac-1797629525-1797575525",
         "referer": "https://streamxhd1.com/live1.php?stream=nba1",
         "origin": "https://streamxhd1.com/live1.php?stream=nba1",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -620,25 +575,25 @@
       "teamBFlag": "",
       "eventName": "NBA",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "NBA League Pass 3 [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=20cfb378c245d3ad4a301659f60597821d915297-e4-1797622299-1797568299",
+        "stream_url": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=e9ebc45517c3cbf810f9257dabb32f33c7fd6520-8a-1797629526-1797575526",
         "referer": "https://streamxhd1.com/live1.php?stream=nba3",
         "origin": "https://streamxhd1.com/live1.php?stream=nba3",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "Prime Video 1 [STRMXHD] 2",
-        "stream_url": "https://khala.futvivosk.com/global/amazon1/index.m3u8?token=1f8b3e96b1af1075f7c719e9bec4ae138c0a60e7-a6-1797622299-1797568299",
+        "stream_url": "https://khala.futvivosk.com/global/amazon1/index.m3u8?token=e3f39ea334f08269677862d5599cfac318efeecc-41-1797629526-1797575526",
         "referer": "https://streamxhd1.com/live1.php?stream=amazon1",
         "origin": "https://streamxhd1.com/live1.php?stream=amazon1",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -651,18 +606,18 @@
       "teamBFlag": "",
       "eventName": "NBA",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "NBA League Pass 10 [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=3a9aef384ac678187efbe8d4ce2aa21b9e665278-85-1797622300-1797568300",
+        "stream_url": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=7b702a289339ac428f29e877a105a02b4b0c6f6f-a6-1797629527-1797575527",
         "referer": "https://streamxhd1.com/live1.php?stream=nba10",
         "origin": "https://streamxhd1.com/live1.php?stream=nba10",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -675,18 +630,18 @@
       "teamBFlag": "",
       "eventName": "NBA",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "NBA League Pass 9 [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=3a69fa406054989da49d8e0ac939454015941be2-31-1797622299-1797568299",
+        "stream_url": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=96ed83c9c313725e8da102a9b8e705cb46890831-62-1797629526-1797575526",
         "referer": "https://streamxhd1.com/live1.php?stream=nba9",
         "origin": "https://streamxhd1.com/live1.php?stream=nba9",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -699,18 +654,18 @@
       "teamBFlag": "",
       "eventName": "NBA",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "NBA League Pass 11 [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/nba11/index.m3u8?token=4d201abed398a845734752e2cc99d0c37339e321-6c-1797622300-1797568300",
+        "stream_url": "https://khala.futvivosk.com/global/nba11/index.m3u8?token=b61c8442a1f2bf0c0714db4c53307d8ca096deea-16-1797629527-1797575527",
         "referer": "https://streamxhd1.com/live1.php?stream=nba11",
         "origin": "https://streamxhd1.com/live1.php?stream=nba11",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -723,18 +678,18 @@
       "teamBFlag": "",
       "eventName": "NBA",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "NBA League Pass 2 [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=d043ab1fb99724827427ab6d13559003607729ef-4f-1797622299-1797568299",
+        "stream_url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=d8c42caa956ced179914181b7c182530cb741551-51-1797629526-1797575526",
         "referer": "https://streamxhd1.com/live1.php?stream=nba2",
         "origin": "https://streamxhd1.com/live1.php?stream=nba2",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -747,18 +702,18 @@
       "teamBFlag": "",
       "eventName": "NBA",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "NBA League Pass 1 [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=1de30de18a45750b1150965703627bcceaaf5bfe-f4-1797622299-1797568299",
+        "stream_url": "https://khala.futvivosk.com/global/nba1/index.m3u8?token=9e8e209c89bf18b850e69236a3f98bc07138c6a1-ca-1797629526-1797575526",
         "referer": "https://streamxhd1.com/live1.php?stream=nba1",
         "origin": "https://streamxhd1.com/live1.php?stream=nba1",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -771,18 +726,18 @@
       "teamBFlag": "",
       "eventName": "NBA",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "NBA League Pass 6 [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=a95a5894492971ec30d9f8e2241b58191a5a386d-30-1797622300-1797568300",
+        "stream_url": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=fd0554092cad0f1eb0374db6a2acd3c7f2b5b35e-f0-1797629527-1797575527",
         "referer": "https://streamxhd1.com/live1.php?stream=nba6",
         "origin": "https://streamxhd1.com/live1.php?stream=nba6",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -795,18 +750,18 @@
       "teamBFlag": "",
       "eventName": "NBA",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "NBA League Pass 8 [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=9493a85e2e070ba6d463034e70f0fbbdb512510f-06-1797622300-1797568300",
+        "stream_url": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=8c5eda185409731d8d28f8721df3e3884da4a456-2f-1797629527-1797575527",
         "referer": "https://streamxhd1.com/live1.php?stream=nba8",
         "origin": "https://streamxhd1.com/live1.php?stream=nba8",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -819,18 +774,18 @@
       "teamBFlag": "",
       "eventName": "NBA",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "NBA League Pass 2 [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=6f27fba4c606880cc6d4f3f7d50989b9268c8143-6b-1797622298-1797568298",
+        "stream_url": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=0dbb8fdd4d4df23aae5f79ca79aaddd56b4826f1-91-1797629525-1797575525",
         "referer": "https://streamxhd1.com/live1.php?stream=nba2",
         "origin": "https://streamxhd1.com/live1.php?stream=nba2",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -843,18 +798,18 @@
       "teamBFlag": "",
       "eventName": "NBA",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "NBA League Pass 12 [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/nba12/index.m3u8?token=1d6b86d094f10a1f6c0301169c8b2ee8958398e0-e6-1797622300-1797568300",
+        "stream_url": "https://khala.futvivosk.com/global/nba12/index.m3u8?token=73c9984000b256fd7adf15b4f0c0bb52c9d45177-37-1797629528-1797575528",
         "referer": "https://streamxhd1.com/live1.php?stream=nba12",
         "origin": "https://streamxhd1.com/live1.php?stream=nba12",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -867,210 +822,18 @@
       "teamBFlag": "",
       "eventName": "NBA",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "NBA League Pass 5 [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=de1cde87503f6cce7ed1507f2dea58a3eb1862d5-be-1797622298-1797568298",
+        "stream_url": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=fa4ae03d159ec0adf39269b8ecc688140832d91f-22-1797629526-1797575526",
         "referer": "https://streamxhd1.com/live1.php?stream=nba5",
         "origin": "https://streamxhd1.com/live1.php?stream=nba5",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
-  },
-  {
-    "status": "LIVE",
-    "Category": "Hockey",
-    "event_name": "Boston Bruins Vs St Louis Blues",
-    "eventInfo": {
-      "teamA": "Boston Bruins",
-      "teamB": "St Louis Blues",
-      "teamAFlag": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "teamBFlag": "",
-      "eventName": "NHL Hockey",
-      "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "startTime": "18/12/2026 02:03:39 PM"
-    },
-    "streams": [
-      {
-        "channel_name": "FAWA",
-        "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/31356017-9831-451a-b4b6-439f968011ca/master.m3u8",
-        "referer": "http://www.fawanews.sc/",
-        "origin": "http://www.fawanews.sc/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-      }
-    ],
-    "timestamp": 1797577419
-  },
-  {
-    "status": "LIVE",
-    "Category": "Hockey",
-    "event_name": "Columbus Blue Jackets Vs Seattle Kraken",
-    "eventInfo": {
-      "teamA": "Columbus Blue Jackets",
-      "teamB": "Seattle Kraken",
-      "teamAFlag": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "teamBFlag": "",
-      "eventName": "NHL Hockey",
-      "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "startTime": "18/12/2026 02:03:39 PM"
-    },
-    "streams": [
-      {
-        "channel_name": "FAWA",
-        "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/742ef223-03e5-4512-81ac-0980d5a75fe6/master.m3u8",
-        "referer": "http://www.fawanews.sc/",
-        "origin": "http://www.fawanews.sc/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-      }
-    ],
-    "timestamp": 1797577419
-  },
-  {
-    "status": "LIVE",
-    "Category": "Hockey",
-    "event_name": "Edmonton Oilers Vs Dallas Stars",
-    "eventInfo": {
-      "teamA": "Edmonton Oilers",
-      "teamB": "Dallas Stars",
-      "teamAFlag": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "teamBFlag": "",
-      "eventName": "NHL Hockey",
-      "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "startTime": "18/12/2026 02:03:39 PM"
-    },
-    "streams": [
-      {
-        "channel_name": "FAWA",
-        "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b5dd66d5-187f-4540-8257-04d880785d80/master.m3u8",
-        "referer": "http://www.fawanews.sc/",
-        "origin": "http://www.fawanews.sc/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-      }
-    ],
-    "timestamp": 1797577419
-  },
-  {
-    "status": "LIVE",
-    "Category": "Hockey",
-    "event_name": "New Jersey Devils Vs Toronto Maple Leafs",
-    "eventInfo": {
-      "teamA": "New Jersey Devils",
-      "teamB": "Toronto Maple Leafs",
-      "teamAFlag": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "teamBFlag": "",
-      "eventName": "NHL Hockey",
-      "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "startTime": "18/12/2026 02:03:39 PM"
-    },
-    "streams": [
-      {
-        "channel_name": "FAWA",
-        "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b12b7b94-a4c2-4f02-8e25-b74814f52ab3/master.m3u8",
-        "referer": "http://www.fawanews.sc/",
-        "origin": "http://www.fawanews.sc/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-      }
-    ],
-    "timestamp": 1797577419
-  },
-  {
-    "status": "LIVE",
-    "Category": "Hockey",
-    "event_name": "Pittsburgh Penguins Vs Los Angeles Kings",
-    "eventInfo": {
-      "teamA": "Pittsburgh Penguins",
-      "teamB": "Los Angeles Kings",
-      "teamAFlag": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "teamBFlag": "",
-      "eventName": "NHL Hockey",
-      "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "startTime": "18/12/2026 02:03:39 PM"
-    },
-    "streams": [
-      {
-        "channel_name": "FAWA",
-        "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5030d067-8769-4d1d-97c6-df99cc7200a5/master.m3u8",
-        "referer": "http://www.fawanews.sc/",
-        "origin": "http://www.fawanews.sc/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-      }
-    ],
-    "timestamp": 1797577419
-  },
-  {
-    "status": "LIVE",
-    "Category": "Hockey",
-    "event_name": "Tampa Bay Lightning Vs Calgary Flames",
-    "eventInfo": {
-      "teamA": "Tampa Bay Lightning",
-      "teamB": "Calgary Flames",
-      "teamAFlag": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "teamBFlag": "",
-      "eventName": "NHL Hockey",
-      "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "startTime": "18/12/2026 02:03:39 PM"
-    },
-    "streams": [
-      {
-        "channel_name": "FAWA",
-        "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/8353299f-ffa8-4ffe-804b-3ee5a2750cdb/master.m3u8",
-        "referer": "http://www.fawanews.sc/",
-        "origin": "http://www.fawanews.sc/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-      }
-    ],
-    "timestamp": 1797577419
-  },
-  {
-    "status": "LIVE",
-    "Category": "Hockey",
-    "event_name": "Utah Mammoth Vs Carolina Hurricanes",
-    "eventInfo": {
-      "teamA": "Utah Mammoth",
-      "teamB": "Carolina Hurricanes",
-      "teamAFlag": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "teamBFlag": "",
-      "eventName": "NHL Hockey",
-      "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "startTime": "18/12/2026 02:03:39 PM"
-    },
-    "streams": [
-      {
-        "channel_name": "FAWA",
-        "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3ca92314-44ea-4cc1-b827-0ebd7a93a7fc/master.m3u8",
-        "referer": "http://www.fawanews.sc/",
-        "origin": "http://www.fawanews.sc/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-      }
-    ],
-    "timestamp": 1797577419
-  },
-  {
-    "status": "LIVE",
-    "Category": "Hockey",
-    "event_name": "Washington Capitals Vs Detroit Red Wings",
-    "eventInfo": {
-      "teamA": "Washington Capitals",
-      "teamB": "Detroit Red Wings",
-      "teamAFlag": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "teamBFlag": "",
-      "eventName": "NHL Hockey",
-      "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "startTime": "18/12/2026 02:03:39 PM"
-    },
-    "streams": [
-      {
-        "channel_name": "FAWA",
-        "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/680cdff4-4671-47c4-9ffa-5de56501627f/master.m3u8",
-        "referer": "http://www.fawanews.sc/",
-        "origin": "http://www.fawanews.sc/",
-        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-      }
-    ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -1083,18 +846,18 @@
       "teamBFlag": "",
       "eventName": "NHL",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "WEBCAST",
-        "stream_url": "https://webcast-origin.b-cdn.net/bcdn_token=O5Jw1-io1lZ8r55SVWNdY719YbBMxDD7ZWG2vL5f3bM&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHAFaA0fffd_iHiSyVq4cDw%2F&expires=1797577417/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHAFaA0fffd_iHiSyVq4cDw/168.m3u8",
+        "stream_url": "https://webcast-origin.b-cdn.net/bcdn_token=7PTAUB-WnI32Lf6ktGIhrXVCbufQDEYHVta0iu0joYE&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHAFaA0fffd_iHiSyVq4cDw%2F&expires=1797584644/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHAFaA0fffd_iHiSyVq4cDw/168.m3u8",
         "referer": "https://slapstreams.com",
         "origin": "https://slapstreams.com",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -1107,18 +870,18 @@
       "teamBFlag": "",
       "eventName": "NHL",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "WEBCAST",
-        "stream_url": "https://webcast-origin.b-cdn.net/bcdn_token=mz5-Z83MN929OrZElYyRciYhM49o1jOEUndqarfnLio&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFEvnHU4WCzvyFKyCgQscsg%2F&expires=1797577417/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFEvnHU4WCzvyFKyCgQscsg/171.m3u8",
+        "stream_url": "https://webcast-origin.b-cdn.net/bcdn_token=NXQCdJ0VyODDOE3wkJoW9EYcwIZ8HBxI6OYxWbPdhGs&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFEvnHU4WCzvyFKyCgQscsg%2F&expires=1797584645/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFEvnHU4WCzvyFKyCgQscsg/171.m3u8",
         "referer": "https://slapstreams.com",
         "origin": "https://slapstreams.com",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -1131,18 +894,18 @@
       "teamBFlag": "",
       "eventName": "NHL",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "WEBCAST",
-        "stream_url": "https://webcast-origin.b-cdn.net/bcdn_token=RVLKLzpRdxPBDsaxg6qXnxpylpggBoa_Bt4kyMudrxQ&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHSAWH4MBDGBLVmwIkvx00u%2F&expires=1797577419/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHSAWH4MBDGBLVmwIkvx00u/89.m3u8",
+        "stream_url": "https://webcast-origin.b-cdn.net/bcdn_token=cVzc-aqDdwetlBLSJxf9Ld2h-9RywlnCI3tI1olhvKA&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHSAWH4MBDGBLVmwIkvx00u%2F&expires=1797584646/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhHSAWH4MBDGBLVmwIkvx00u/89.m3u8",
         "referer": "https://slapstreams.com",
         "origin": "https://slapstreams.com",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -1155,18 +918,18 @@
       "teamBFlag": "",
       "eventName": "NHL",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "WEBCAST",
-        "stream_url": "https://webcast-origin.b-cdn.net/bcdn_token=nBY2fygpwLp5kUAITCMBlrEtnUWXhhAToxE3e0jA8RQ&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG0FFZbz0ur9jCT7HGsSmfs%2F&expires=1797577416/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG0FFZbz0ur9jCT7HGsSmfs/99.m3u8",
+        "stream_url": "https://webcast-origin.b-cdn.net/bcdn_token=NiP8wO-Up7a2EuLxw0-MzAL71c9RD9_qnxEtkj4qVXM&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG0FFZbz0ur9jCT7HGsSmfs%2F&expires=1797584644/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhG0FFZbz0ur9jCT7HGsSmfs/99.m3u8",
         "referer": "https://slapstreams.com",
         "origin": "https://slapstreams.com",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -1179,18 +942,18 @@
       "teamBFlag": "",
       "eventName": "NHL",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "WEBCAST",
-        "stream_url": "https://webcast-origin.b-cdn.net/bcdn_token=AtB4Bg1Gk0-TfWZVOrjj2FEelDnbEQwPqgLCfcrS9ro&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFAL6Lms4mamscktFmCci32%2F&expires=1797577415/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFAL6Lms4mamscktFmCci32/93.m3u8",
+        "stream_url": "https://webcast-origin.b-cdn.net/bcdn_token=AjHq7pottMbBnwjyzFtthdHeJqCNFdHhsTWmaf_djQ0&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFAL6Lms4mamscktFmCci32%2F&expires=1797584642/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFAL6Lms4mamscktFmCci32/93.m3u8",
         "referer": "https://slapstreams.com",
         "origin": "https://slapstreams.com",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -1203,18 +966,18 @@
       "teamBFlag": "",
       "eventName": "NHL",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "WEBCAST",
-        "stream_url": "https://webcast-origin.b-cdn.net/bcdn_token=HD1z8SMt8cA4IyNyL0Oxx89-N0f3T1I5QwGIZG1BPCk&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFjRi4lDr6sakxuTRPVBLFQ%2F&expires=1797577418/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFjRi4lDr6sakxuTRPVBLFQ/174.m3u8",
+        "stream_url": "https://webcast-origin.b-cdn.net/bcdn_token=iN7lTSivka1jX0ClzXNXGumq-uYpyhMi6iZ715B7fI8&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFjRi4lDr6sakxuTRPVBLFQ%2F&expires=1797584645/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFjRi4lDr6sakxuTRPVBLFQ/174.m3u8",
         "referer": "https://slapstreams.com",
         "origin": "https://slapstreams.com",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -1227,18 +990,18 @@
       "teamBFlag": "",
       "eventName": "NHL",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "WEBCAST",
-        "stream_url": "https://webcast-origin.b-cdn.net/bcdn_token=Ndhede8JIUaCgrJdXCp2ONYhuabGjcjJL0kXbhQFvBo&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEBq9y1XrFWWHFSmQ_geFL9%2F&expires=1797577418/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEBq9y1XrFWWHFSmQ_geFL9/98.m3u8",
+        "stream_url": "https://webcast-origin.b-cdn.net/bcdn_token=Wa9w5vKiPlHCxT1StmaVLFoHDuVG0uBljA5VxoCg81A&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEBq9y1XrFWWHFSmQ_geFL9%2F&expires=1797584646/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhEBq9y1XrFWWHFSmQ_geFL9/98.m3u8",
         "referer": "https://slapstreams.com",
         "origin": "https://slapstreams.com",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -1251,18 +1014,18 @@
       "teamBFlag": "",
       "eventName": "NHL",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "WEBCAST",
-        "stream_url": "https://webcast-origin.b-cdn.net/bcdn_token=JrVcoAwP-Uv6hgsDrrNvDjfVx2FIdo1n8v-PM-EjlRM&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFGpu-9Sam2jQ9k5hPDLsw9%2F&expires=1797577416/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFGpu-9Sam2jQ9k5hPDLsw9/169.m3u8",
+        "stream_url": "https://webcast-origin.b-cdn.net/bcdn_token=fGrhFEV3W97jV8Ixo0luYiz5nXJJnpQqWHooJOJMRh8&token_path=%2Fplay%2FAtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFGpu-9Sam2jQ9k5hPDLsw9%2F&expires=1797584643/play/AtZ1azAZy6Iwi58XP64ADLesJLryilHoIej8sPT4yhFGpu-9Sam2jQ9k5hPDLsw9/169.m3u8",
         "referer": "https://slapstreams.com",
         "origin": "https://slapstreams.com",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -1275,67 +1038,67 @@
       "teamBFlag": "",
       "eventName": "Serie A",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "Disney + [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/disney2/index.m3u8?token=c5fd62598a897bd878916b4467ffb6b9c6e6de15-62-1797622295-1797568295",
+        "stream_url": "https://khala.futvivosk.com/global/disney2/index.m3u8?token=f075e7c50f8e88b955b1f668cf001c54395a06a8-af-1797629522-1797575522",
         "referer": "https://streamxhd1.com/live1.php?stream=disney2",
         "origin": "https://streamxhd1.com/live1.php?stream=disney2",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "ESPN 2 [STRMXHD] 2",
-        "stream_url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=ab02e5cb90fa3215a33096f76046d272d473b464-38-1797622295-1797568295",
+        "stream_url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=5472b049e4b302f6f5efe86045c4073f61f23b8e-97-1797629523-1797575523",
         "referer": "https://streamxhd1.com/live1.php?stream=espn2",
         "origin": "https://streamxhd1.com/live1.php?stream=espn2",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "ESPN 2 [TVF90] 3",
-        "stream_url": "https://3.ftlly.com:443/espn2/mono.m3u8?token=5fce220dc6034b1fb231901fe5e898310707a1d6-7e-1797594398-1797576398",
+        "stream_url": "https://7.ftlly.com:443/espn2/mono.m3u8?token=3d609998010c453fef41c98d925b40438f33cb06-74-1797601626-1797583626",
         "referer": "https://tvf90.com/1.php?stream=espn2",
         "origin": "https://tvf90.com/1.php?stream=espn2",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "ESPN 2 AR [STRMXHD] 4",
-        "stream_url": "https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=b444cf1cc2f10fa57a5aee4b53f247b69ac0ef6f-ec-1797622295-1797568295",
+        "stream_url": "https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=589419d6ccdcd7e0c03a54958b6eb554c9802c41-74-1797629523-1797575523",
         "referer": "https://streamxhd1.com/live1.php?stream=espn2ar",
         "origin": "https://streamxhd1.com/live1.php?stream=espn2ar",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "ESPN 2 | HD [TVF90] 5",
-        "stream_url": "https://4.ftlly.com:443/espn2/mono.m3u8?token=5382026d52b858dd1cc662aaaff5ba18fbda661d-30-1797594399-1797576399",
+        "stream_url": "https://9.ftlly.com:443/espn2/mono.m3u8?token=bd5d9656684f7f6aa04c5e32125380fb1dd95793-a7-1797601627-1797583627",
         "referer": "https://tvf90.com/hd.php?stream=espn2",
         "origin": "https://tvf90.com/hd.php?stream=espn2",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "ESPN 2 | OP2 [TVF90] 6",
-        "stream_url": "https://12.ftlly.com:443/espn2/mono.m3u8?token=e8a602bd767abba9aead6a1d074ecdcac9bdabfc-10-1797594399-1797576399",
+        "stream_url": "https://8.ftlly.com:443/espn2/mono.m3u8?token=ff4f2a34420a9d1e1e339cd4a61ab7db561643f9-8c-1797601627-1797583627",
         "referer": "https://tvf90.com/2.php?stream=espn2",
         "origin": "https://tvf90.com/2.php?stream=espn2",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "ESPN 2 | OP3 [TVF90] 7",
-        "stream_url": "https://3.ftlly.com:443/espn2/mono.m3u8?token=bbb8063f20e2d68e8268e065febc2b837448a593-a5-1797594399-1797576399",
+        "stream_url": "https://7.ftlly.com:443/espn2/mono.m3u8?token=c9d93eec9bb90663ba90a69529e4b2e11de90d36-81-1797601627-1797583627",
         "referer": "https://tvf90.com/3.php?stream=espn2",
         "origin": "https://tvf90.com/3.php?stream=espn2",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       },
       {
         "channel_name": "Universo [STRMXHD] 8",
-        "stream_url": "https://khala.futvivosk.com/global/universo/index.m3u8?token=853f5c0bc9d2951da93b72354d6e65c0733f9081-da-1797622296-1797568296",
+        "stream_url": "https://khala.futvivosk.com/global/universo/index.m3u8?token=c44db7283e29843cec83cb69aac8ae3fc0940c2d-d4-1797629523-1797575523",
         "referer": "https://streamxhd1.com/live1.php?stream=universo",
         "origin": "https://streamxhd1.com/live1.php?stream=universo",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -1348,18 +1111,18 @@
       "teamBFlag": "",
       "eventName": "Serie A",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "Disney + [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=12de62d1b52efb9ec53494b591e48e17733c4db5-6e-1797622296-1797568296",
+        "stream_url": "https://khala.futvivosk.com/global/disney4/index.m3u8?token=92224e11198c9e8211709cfa91101d5717245dd0-8c-1797629523-1797575523",
         "referer": "https://streamxhd1.com/live1.php?stream=disney4",
         "origin": "https://streamxhd1.com/live1.php?stream=disney4",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -1372,18 +1135,18 @@
       "teamBFlag": "",
       "eventName": "Super Lig",
       "event_logo": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "BeIN Sports Ñ [TVF90]",
-        "stream_url": "https://14.ftlly.com:443/beinsportes/mono.m3u8?token=826a93d25e71821a33faedab52034e8c89627572-61-1797594401-1797576401",
+        "stream_url": "https://2.ftlly.com:443/beinsportes/mono.m3u8?token=8b7bb0a09484c205340ca6f11ddc388d3cecadf8-b1-1797601628-1797583628",
         "referer": "https://tvf90.com/1.php?stream=beinsportes",
         "origin": "https://tvf90.com/1.php?stream=beinsportes",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   },
   {
     "status": "LIVE",
@@ -1396,17 +1159,17 @@
       "teamBFlag": "",
       "eventName": "Superliga Turquía",
       "event_logo": "https://files.catbox.moe/jd3pxq.png",
-      "startTime": "18/12/2026 02:03:39 PM"
+      "startTime": "18/12/2026 04:04:06 PM"
     },
     "streams": [
       {
         "channel_name": "Disney + [STRMXHD]",
-        "stream_url": "https://khala.futvivosk.com/global/disney1/index.m3u8?token=f56cd3d9ba2f5760944da2e3662f10bd3d1c70a9-7b-1797622295-1797568295",
+        "stream_url": "https://khala.futvivosk.com/global/disney1/index.m3u8?token=4bc85b7f42d654d1a68cae02526ff3f91b13c86d-c1-1797629522-1797575522",
         "referer": "https://streamxhd1.com/live1.php?stream=disney1",
         "origin": "https://streamxhd1.com/live1.php?stream=disney1",
         "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
       }
     ],
-    "timestamp": 1797577419
+    "timestamp": 1797584646
   }
 ]
